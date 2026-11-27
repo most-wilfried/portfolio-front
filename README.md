@@ -50,9 +50,7 @@ Le frontend possède son propre dépôt Git `most-wilfried/portfolio-front`. Pou
 
 Voir le [guide détaillé pour réutiliser le projet Vercel existant et publier cette version](DEPLOIEMENT_VERCEL.md).
 
-## État de la récupération
-
-La connexion à l’ancienne base Aiven échoue car son nom d’hôte ne se résout plus. Les cinq routes de l’ancienne API publique sont également inaccessibles. Il ne s’agit donc pas d’un export confirmé de la base.
+## Origine des contenus
 
 Les informations initiales ont été récupérées depuis le CV local, les compétences du seeder et les images locales. Le nouveau positionnement MIAGE/NUMRES, les quatre domaines et les autoévaluations UML (80 %), Merise (50 %) et Kanban (52 %) viennent des informations fournies par le propriétaire. Les 12 compétences techniques existantes restent présentes avec leurs valeurs d’origine (85/65/40), à confirmer. L’IA, les agents et n8n sont explicitement présentés comme des apprentissages et explorations.
 
@@ -60,9 +58,7 @@ GameZone utilise désormais les technologies précisées par le propriétaire : 
 
 Les images et le CV locaux sont conservés dans `public/media/`. Les coordonnées, le nom CREM SOLUTION et la rubrique formation du PDF du CV sont actualisés : MIAGE en cours depuis 2026, IAI 2023–2026 avec trois années et trois diplômes sans dates d’obtention. Les anciennes formations en économie et le baccalauréat sont conservés. Le PDF reste en français ; sa photo, sa présentation et les autres contenus sont conservés. Une version anglaise pourra être ajoutée ultérieurement. Les anciennes variantes de portrait restent disponibles.
 
-L’ancien backend, ses fichiers de configuration et les anciens déploiements ont été déplacés dans `../portfolio-legacy-2026-10-10/`, hors du projet actif, pour permettre une récupération ultérieure. Ils ne sont pas nécessaires au site statique. La base distante n’a pas été modifiée ni supprimée.
-
-Pour terminer la récupération exacte, fournir un export des tables publiques ou rétablir un accès à la base/API. Il restera ensuite à comparer et remplacer les JSON statiques ; aucun compte administrateur ni message privé ne doit être publié.
+L’ancien backend Laravel a été supprimé du dossier local ; son code reste archivé sur GitHub (`most-wilfried/portfolio-back`). Le site n’en dépend plus.
 
 ## Interface et animations
 
